@@ -8,21 +8,25 @@
 #### Android Related
 
 ## Common Pattern Used
-* MVVM architecture + Clean Arachitecture
+* MVVM architecture + Clean Architecture
 * Jetpack Compose
+* Compose Navigation
+* Kotlin Coroutines
 
 
-## Room Database Implementation : Not Done
+## In-memory usage with reactive states in these sample code, preferred to use Room db or equivalent
 
 ## Android Guide
 
-* Home Screen Chart View
+* Home Screen Chart View with detailed filters
 * Vehicle Screen Input Views
 * Android Jetpack Navigation for routing in app
 * Optimized Grid View For Vehicle Listing Chart
+* Custom Picker Dialog for brand, model and fuel type selection
+* Empty field state warning
+
 
 https://youtu.be/BaV24YELUY8
-
 
 
 

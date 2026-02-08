@@ -13,7 +13,7 @@ data class VehicleInfo(
     val otherDetails : VehicleOtherDetails
 ){
     data class VehicleOtherDetails(
-        val yearOP : Date,
+        val yearOP : String,
         val ownerName : String
     )
 }
